@@ -4,7 +4,7 @@ We have created the navigation bar with Home, Year wise questions, Topic wise qu
 
 **Home button :** By clicking on the Home button, we go to the welcome page of PrepBoost.com.
 
-**Year wise button : **By clicking on the year wise button, different years from 2021 to 2011 in sorted order along with the respective Images relevant to that specific year are displayed.  
+**Year wise button :** By clicking on the year wise button, different years from 2021 to 2011 in sorted order along with the respective Images relevant to that specific year are displayed.  
 Images significance : The images we choose signify the most important question asked in that specific year of the exam. Further, it is chosen so that it motivates the students to learn more about those. 
 On selecting a specific year, the users will be displayed all the questions data from that specific year. (yet to be implemented)
 
