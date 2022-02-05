@@ -22,3 +22,6 @@ UI/UX design: We have selected the specific images that will be relevant for the
 We created the user interface by using react-router-dom for the creation of buttons, navigation bar, cards.
 In the main.go we have created template App.js for creation of navigation bar, styling, coloring, resizing.
 In the component's template, we have defined buttons, cards, etc
+
+#Different devices
+We designed a responsive website that automatically adjusts different screen sizes and viewports to make it look good on all devices (desktops, tablets, and phones).
