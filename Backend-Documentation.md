@@ -51,8 +51,7 @@ Get the user details in the form of JSON. For example, the JSON format is given 
     "Username": "Chaitanya Kumar",
     "Mobile": "+3528906575",
     "Email": "chaintanya@gmail.com",
-    "Paid": 1,
-    "Search_left": 1,
+    "Paid": 0,
     "Session_id": "ajddhyakljhsj",
     "Created_at": "2022-02-04T19:33:20.8491701-05:00",
     "Updated_at": "2022-02-04T19:33:20.8491701-05:00"
@@ -78,5 +77,33 @@ POST
 
 ### OUTPUT
 
-The user details will be successfully updated and the new user details json is given.
+The user details will be successfully updated and the new user details JSON is given. For example the above user details are modified.
+
+```javascript
+{
+    "ID": 2,
+    "Username": "Chaitanya Kumar Reddy",
+    "Mobile": "+3529008785",
+    "Email": "chaintanya39@gmail.com",
+    "Paid": 0,
+    "Session_id": "sfsdfdajddhyakljhsj",
+    "Created_at": "2022-02-04T19:33:20.8491701-05:00",
+    "Updated_at": "2022-02-04T20:33:20.8491701-05:00"
+}
+```
+### Response code 
+
+Status Codes : 200, 400, 501
+Example : 
+code : 200 OK
+
+## Delete User Details
+
+### Endpoint
+
+/users/{id}
+
+### Method
+
+DELETE
 
