@@ -107,3 +107,20 @@ code : 200 OK
 
 DELETE
 
+### OUTPUT
+
+All the user details will be deleted from the database. 
+
+```javascript
+
+{
+    "success": true,
+    "deleted_id": 4
+}
+```
+
+### Response code 
+
+Status Codes : 200, 400, 501
+Example : 
+code : 200 OK
