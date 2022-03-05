@@ -2,6 +2,9 @@ The frontend currently implements the Node. JS and React framework.
 
 We have created the navigation bar with Home, Year-wise questions, Topic-wise questions currently.
 
+# Login button
+ By clicking on the Login button, login page will be opened and it will also have a button to redirect to signup page.
+
 # Home button
  By clicking on the Home button, we go to the welcome page of PrepBoost.com.
 
@@ -16,6 +19,9 @@ In the topic wise button, topic wise/subject wise questions are displayed.
 After analyzing the paper and speaking to some students who are preparing for the exam, we have categorized all the questions in the Prelims paper into 18 sub-categories like Economy, Polity, Geography, Ancient History, Modern History and more.
 Students can also focus on the specific topic/subject which they need to improve/focus upon.
 UI/UX design: We have selected the specific images that will be relevant for the specific subject so that the user can identify the subject/topic directly even without reading the text. This is done by keeping in mind the UI/UX design.
+
+# Questions
+When the user clicks on the year or topic he wants to prepare, the questions related will be fetched from the backend and displayed here. Users can answer these questions. The answers will be stored in the session. Once he answers all the questions in the section, scores and results will be displayed.
 
 
 
