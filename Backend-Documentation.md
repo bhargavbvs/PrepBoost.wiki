@@ -202,7 +202,7 @@ POST
 | Key  | Description | Type | Required |
 | ------------- | ------------- | ----------- | ------------ |
 |ID | unique identifier | uint | Yes |  
-| Exam| exam type | string | Yes | Yes |
+| Exam| exam type | string | Yes | 
 | Type| exam Level Prelims | string | Yes|
 | Year| year wise | uint | Yes |
 | Question | Question asked in the exam | string | Yes |
