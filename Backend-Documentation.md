@@ -189,5 +189,54 @@ Post the year wise questions in the form of JSON. For example, the JSON format i
 Response code
 Status Codes : 200, 400, 501 Example : code : 200 OK
 
+### Endpoint
+
+/topicwise/{topicId}/{subtopicId}
+
+### Method
+POST
+
+### Fields
+| Key  | Description | Type | Required |
+| ------------- | ------------- | ----------- | ------------ |
+| ID | unique identifier | uint | Yes |  
+| Exam| exam type | string | Yes | Yes |
+| Type| exam Level Prelims | string | Yes|
+| Year| year wise | uint | Yes |
+| Question | Question asked in the exam | string | Yes |
+| Answer | Solution like which option is correct | string | Yes |
+| Option1 | Description of Option 1 | string | Yes |
+| Option2 | Description of Option 2 | string | Yes |
+| Option3 | Description of Option 3 | string | Yes |
+| Option4 | Description of Option 4 | string | Yes |
+| Explanation | Elaborate on the solution giving key concepts | string | No |
+| Learning | Techniques to solve the question | string | No |
+| Source | From where the question is asked and solution is obtained from | string | No |
+
+### OUTPUT
+All  topic wise questions from the database will be extracted based on topic Ids 
+Post the topic wise  questions in the form of JSON. For example, the JSON format is given below.
+
+```javascript
+
+
+
+
+
  
- 
+  {
+        "ID": 221,
+        "Exam": "IAS",
+        "Type": "Prelims",
+        "Year": 2018,
+        "Question": "Increase in absolute and per capita real GNP do not connote a higher level of economic development, if",
+        "Answer": "C",
+        "Answered": "",
+        "Option1": "Industrial output fails to keep pace with agricultural output.",
+        "Option2": "Agricultural output fails to keep pace with industrial output.",
+        "Option3": "Poverty and unemployment increase.",
+        "Option4": "Imports grow faster than exports.",
+        "Explanation": "",
+        "Learning": "",
+        "Source": ""
+    }
