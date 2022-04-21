@@ -197,9 +197,11 @@ Status Codes : 200, 400, 501 Example : code : 200 OK
 POST
 
 ### Fields
+
+
 | Key  | Description | Type | Required |
 | ------------- | ------------- | ----------- | ------------ |
-| ID | unique identifier | uint | Yes |  
+|ID | unique identifier | uint | Yes |  
 | Exam| exam type | string | Yes | Yes |
 | Type| exam Level Prelims | string | Yes|
 | Year| year wise | uint | Yes |
